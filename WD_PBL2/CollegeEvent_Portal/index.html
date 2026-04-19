@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Era ERP Portal | Grafest 2026</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="logo">GEU<span>Portal</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><a href="#"><i class="fa-solid fa-border-all"></i> <span class="link-text">Dashboard</span></a></li>
+            <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> <span class="link-text">Academics</span></a></li>
+            <li class="section-title">Grafest 2026</li>
+            <li><a href="#"><i class="fa-solid fa-calendar-check"></i> <span class="link-text">Event Registrations</span></a></li>
+            <li><a href="#"><i class="fa-solid fa-masks-theater"></i> <span class="link-text">Cultural Events</span></a></li>
+            <li><a href="#"><i class="fa-solid fa-microchip"></i> <span class="link-text">Dept Events</span></a></li>
+            <li class="section-title">Account</li>
+            <li><a href="#"><i class="fa-solid fa-user"></i> <span class="link-text">Profile</span></a></li>
+            <li><a href="#"><i class="fa-solid fa-gear"></i> <span class="link-text">Settings</span></a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <a href="#" class="logout-btn"><i class="fa-solid fa-sign-out-alt"></i> <span class="link-text">Logout</span></a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        
+        <!-- TOP NAV -->
+        <nav class="topbar">
+            <div class="toggle-btn" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="search-box">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search events, courses, students..." />
+            </div>
+            <div class="topbar-actions">
+                <div class="notification-badge">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Arinjay+Student&background=random" alt="User Avatar" class="avatar">
+                    <div class="user-info">
+                        <span class="user-name">Arinjay Kumar</span>
+                        <span class="user-role">Student - B.Tech CS</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- DASHBOARD CONTAINER -->
+        <div class="dashboard-container">
+            
+            <!-- HERO BANNER (GRAFEST THEME) -->
+            <div class="hero-banner">
+                <video autoplay loop muted playsinline class="hero-video">
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-crowd-in-front-of-a-stage-at-a-concert-14498-large.mp4" type="video/mp4">
+                </video>
+                <div class="hero-content">
+                    <h1>Welcome to <span>Grafest 2026</span></h1>
+                    <p>The flagship Inter-university fest hosted by Graphic Era. Prepare for innovation, creativity, and endless fun!</p>
+                    <div class="countdown-container" id="countdown">
+                        <div class="time-box"><span id="days">00</span><p>Days</p></div>
+                        <div class="time-box"><span id="hours">00</span><p>Hours</p></div>
+                        <div class="time-box"><span id="mins">00</span><p>Minutes</p></div>
+                        <div class="time-box"><span id="secs">00</span><p>Seconds</p></div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary">Explore Events <i class="fa-solid fa-arrow-right"></i></button>
+                        <button class="btn btn-secondary">My Registrations</button>
+                    </div>
+                </div>
+                <div class="hero-overlay"></div>
+            </div>
+
+            <!-- STATS QUICK VIEW -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon attendance"><i class="fa-solid fa-clipboard-user"></i></div>
+                    <div class="stat-details">
+                        <h3>85%</h3>
+                        <p>Total Attendance</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon gpa"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="stat-details">
+                        <h3>8.8</h3>
+                        <p>Current CGPA</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon events"><i class="fa-solid fa-ticket"></i></div>
+                    <div class="stat-details">
+                        <h3>4</h3>
+                        <p>Events Registered</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon alerts"><i class="fa-solid fa-bell"></i></div>
+                    <div class="stat-details">
+                        <h3>2</h3>
+                        <p>Pending Assignments</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TWO COLUMN LAYOUT -->
+            <div class="content-grid">
+                
+                <!-- UPCOMING EVENTS CAROUSEL -->
+                <div class="events-section panel">
+                    <div class="panel-header">
+                        <h2>Featured Grafest Events</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="event-list">
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">APR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Star Night Performance</h4>
+                                <p>Main Stage, GEU Campus</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline">Register</button>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">16</span>
+                                <span class="month">APR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Hackathon 2026</h4>
+                                <p>B.Tech Block</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline">Register</button>
+                        </div>
+                         <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">17</span>
+                                <span class="month">APR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Battle of Bands</h4>
+                                <p>Auditorium</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline">Register</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NOTICES / ACADEMIC UPDATES -->
+                <div class="notices-section panel">
+                    <div class="panel-header">
+                        <h2>Important Notices</h2>
+                        <a href="#" class="view-all">Archive</a>
+                    </div>
+                    <ul class="notice-list">
+                        <li>
+                            <div class="notice-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+                            <div class="notice-text">
+                                <h5>Semester Fees Deadline</h5>
+                                <span>Due: 10th May 2026. Please pay via portal.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="notice-icon"><i class="fa-solid fa-file-alt"></i></div>
+                            <div class="notice-text">
+                                <h5>Mid-term syllabus updated</h5>
+                                <span>Check the academic section for CSE 3rd Year.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="notice-icon"><i class="fa-solid fa-calendar"></i></div>
+                            <div class="notice-text">
+                                <h5>Holidays declared for Grafest</h5>
+                                <span>Classes suspended from 15-17 April.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
